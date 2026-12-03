@@ -105,9 +105,7 @@ const METRO_LINES = [
 ];
 
 const CPTM_LINES = [
-    "10",
-    "11",
-    "12"
+    "10"
 ];
 
 const PRIVATE_LINES = [
@@ -117,6 +115,8 @@ const PRIVATE_LINES = [
     "7",
     "8",
     "9",
+    "11",
+    "12",
     "13"
 ];
 
